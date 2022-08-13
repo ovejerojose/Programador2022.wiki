@@ -1,6 +1,6 @@
 # Respuestas:
 # 1)
-Si cometió una infracción, porque el dueño de la veterinaria en cuestión tendría que haberle comentado a los propietarios  de las mascotas que quería hacer una página web de dicha veterinaria, y en ese caso pedirles  su autorización para poder publicar sus datos personales y las imágenes de sus mascotas.
+Si cometió una infracción, porque el dueño de la veterinaria en cuestión tendría que haberle comentado a los propietarios  de las mascotas que tenía la intención de hacer una página web para dicha veterinaria, y en ese caso pedirles  su autorización para poder publicar sus datos personales y las imágenes de sus mascotas.
 # 2)
 Corresponde la Ley 25.326 de Protección de Datos Personales.
 # 3)
